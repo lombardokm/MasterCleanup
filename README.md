@@ -1,3 +1,10 @@
+![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Last Commit](https://img.shields.io/github/last-commit/lombardokm/MasterCleanup)
+![Repo Size](https://img.shields.io/github/repo-size/lombardokm/MasterCleanup)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
+
 README.md — MasterCleanup.ps1
 Overview
 MasterCleanup.ps1 is a fully automated, parameter‑driven Windows maintenance and cleanup engine designed for systems engineers, architects, and power users who want predictable, safe, and repeatable system hygiene.
